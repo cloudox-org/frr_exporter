@@ -4,7 +4,7 @@
 
 Name: frr_exporter
 Version: 1.12.0
-Release: 1%{?dist}
+Release: 2%{?dist}
 Summary: Prometheus exporter for FRR metrics
 License: MIT
 URL:     https://github.com/tynany/frr_exporter
@@ -54,9 +54,12 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 1.12.0
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 1.12.0-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 1.12.0-1
 - Initial packaging for the 1.12.0 branch
-* Wed Apr 08 2026 Ivan Garcia <igarcia@cloudox.org> - 1.11.0
+* Wed Apr 08 2026 Ivan Garcia <igarcia@cloudox.org> - 1.11.0-1
 - Initial packaging for the 1.11.0 branch
-* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 1.10.1
+* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 1.10.1-1
 - Initial packaging for the 1.10.1 branch
